@@ -1,6 +1,6 @@
 /**
- * Chain-of-thought (CoT) prompting is a technique where you ask the model to reason step by step before giving the final answer.
- * Working through the logic out loud helps the model handle nuance and multi-part decisions.
+ * Persona prompting is a technique where you assign the model a specific role.
+ * The persona shapes its vocabulary, priorities, tone, and what details it flags as important.
  */
 
 import 'dotenv/config';
