@@ -4,7 +4,7 @@ Small Node.js examples of common prompting techniques, all aimed at the same tas
 
 Each file in `prompts/` is a standalone script. Later files reuse the same message and stack techniques on top of earlier ones, so you can compare how the instruction changes the answer.
 
-**Blog:** [Prompt Engineering Explained: From "Just Ask AI" to Mastering the Art of Prompts 🚀](https://rishikesh-vedpathak.hashnode.dev/prompt-engineering-explained-from-just-ask-ai-to-mastering-the-art-of-prompts#6-output-formatting-structured-output)
+**Blog:** [Prompt Engineering Explained: From "Just Ask AI" to Mastering the Art of Prompts 🚀](https://rishikesh-vedpathak.hashnode.dev/prompt-engineering-explained-from-just-ask-ai-to-mastering-the-art-of-prompts)
 
 ## Techniques
 
