@@ -26,4 +26,4 @@ async function main() {
   console.log(response.text);
 }
 
-main();
+main().catch(console.error);
