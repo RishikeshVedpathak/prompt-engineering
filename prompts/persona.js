@@ -22,7 +22,6 @@ async function main() {
                 1. List what the customer is happy about.
                 2. List what the customer is unhappy about.
                 3. Decide which outweighs the other, or whether both matter. Then give the final answer on a new line starting with "Sentiment:".
-                Use the examples below to help you classify the sentiment:
             `,
         },
         contents: [
